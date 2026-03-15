@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="RABW-001" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+	<metadata>
+		<schema>ADL SCORM</schema>
+		<schemaversion>1.2</schemaversion>
+		<lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+			<general>
+				<title>
+					<langstring xml:lang="x-none">RABW &amp; CorenetX Model Requirements</langstring>
+				</title>
+				<description>
+					<langstring xml:lang="x-none">Proudly created by SJ Global Academy</langstring>
+				</description>
+				<keyword>
+				  	<langstring xml:lang="x-none">RABW</langstring>
+        			</keyword>
+			</general>
+			<lifecycle>
+				<version>
+					<langstring xml:lang="x-none">1</langstring>
+				</version>
+				<status>
+					<source>
+						<langstring xml:lang="x-none">LOMv1.0</langstring>
+					</source>
+					<value>
+						<langstring xml:lang="x-none">Final</langstring>
+					</value>
+				</status>
+			</lifecycle>
+			<metametadata>
+				<metadatascheme>ADL SCORM 1.2</metadatascheme>
+			</metametadata>
+			<educational>
+				<typicallearningtime>
+					<datetime>PT0H0M0S</datetime>
+				</typicallearningtime>
+			</educational>
+			<rights>
+				<cost>
+					<source>
+						<langstring xml:lang="x-none">LOMv1.0</langstring>
+					</source>
+					<value>
+						<langstring xml:lang="x-none">yes</langstring>
+					</value>
+				</cost>
+				<copyrightandotherrestrictions>
+					<source>
+						<langstring xml:lang="x-none">LOMv1.0</langstring>
+					</source>
+					<value>
+						<langstring xml:lang="x-none">yes</langstring>
+					</value>
+				</copyrightandotherrestrictions>
+			</rights>
+		</lom>
+	</metadata>
+	<organizations default="RABW_&amp;_CorenetX_Model_Requirements_ORG">
+		<organization identifier="RABW_&amp;_CorenetX_Model_Requirements_ORG">
+			<title>RABW &amp; CorenetX Model Requirements</title>
+			<item identifier="RABW1_SCO" isvisible="true" identifierref="_RABW-001_RES">
+				<title>RABW for CorenetX </title>
+				<adlcp:masteryscore>80</adlcp:masteryscore>
+			</item>
+		</organization>
+	</organizations>
+	<resources>
+	    <resource identifier="_RABW-001_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+		<file href="story_content/thumbnail.jpg"/>
+<file href="mobile/6GVHpa2hx0T.jpg"/>
+<file href="mobile/5a1oXC452t4.png"/>
+<file href="mobile/635uCOh4iCF.png"/>
+<file href="mobile/5eGqOrpfpB5.png"/>
+<file href="mobile/5xkEyvtLNlk.jpg"/>
+<file href="mobile/5ebxNbzpQcz.png"/>
+<file href="mobile/6W71P1SQ6Ae.png"/>
+<file href="story_content/6WEABNIeF2t.js"/>
+<file href="story_content/6nBKiSuqijJ.js"/>
+<file href="story_content/6adqZ6lEQbA.js"/>
+<file href="story_content/6VBvC2Q3fci.js"/>
+<file href="mobile/61hd4Gh2WeF.png"/>
+<file href="mobile/6r8SccZvnzb.png"/>
+<file href="mobile/63oq5hrPj59.png"/>
+<file href="mobile/5p28sACPNen.png"/>
+<file href="mobile/6lclAolfxBs.png"/>
+<file href="mobile/6h3N1TuAqOt.jpg"/>
+<file href="mobile/6Kxnpxq4tZs.png"/>
+<file href="mobile/6hE4scsrB8V.png"/>
+<file href="story_content/6bfZDlpF7qE_44100_160_0.mp3"/>
+<file href="mobile/5XpCMGI0gZT.png"/>
+<file href="mobile/6BTGuQNebPW.jpg"/>
+<file href="mobile/5bAuI1Fw15V.jpg"/>
+<file href="mobile/6XdreCfdYXO.jpg"/>
+<file href="story_content/5qELZzwJaxR_44100_160_0.mp3"/>
+<file href="mobile/6DaZeQ2sYlc.jpg"/>
+<file href="mobile/6IHyMloC7bl.png"/>
+<file href="story_content/5pI0UDvi9fh_44100_160_0.mp3"/>
+<file href="mobile/5lNnGTIy3vG.jpg"/>
+<file href="mobile/6erXkDFv0aR.jpg"/>
+<file href="story_content/6cspcXuaq7o_44100_160_0.mp3"/>
+<file href="mobile/5dWnjdyfQDO_P_0_0_1252_660.png"/>
+<file href="mobile/5pPF1vkvk57.png"/>
+<file href="story_content/5g0GIPJ3cyk_44100_160_0.mp3"/>
+<file href="mobile/6XTHmRp6yUS_P_159_50_1486_769.png"/>
+<file href="story_content/5hO4olniQAx_44100_160_0.mp3"/>
+<file href="mobile/6AcS7UQY4xB_P_0_87_1743_714.png"/>
+<file href="story_content/6XxDh1nhonO_44100_160_0.mp3"/>
+<file href="mobile/6eW4h8vH4kM.jpg"/>
+<file href="mobile/6FEXSeKEk68.jpg"/>
+<file href="mobile/5gD7D01iw6w.jpg"/>
+<file href="mobile/63MgqAsqcJ9.jpg"/>
+<file href="mobile/5mrF9UiiiPY_P_37_0_2010_445.png"/>
+<file href="story_content/5wfhAHXtuqj_44100_160_0.mp3"/>
+<file href="mobile/67ncGTGPT7B.png"/>
+<file href="story_content/653LPMSmVbU_44100_160_0.mp3"/>
+<file href="mobile/5dL5QRcJmU3_P_140_133_1378_654.png"/>
+<file href="mobile/6OWfEIO6aMh.png"/>
+<file href="story_content/6mk6UukJSA4_44100_160_0.mp3"/>
+<file href="mobile/5W8PCX5ot5m.png"/>
+<file href="mobile/5rQcmalq2dI_P_13_67_1774_901.png"/>
+<file href="mobile/6Tc15rEP1YP.png"/>
+<file href="mobile/6MXeVbFgrme.png"/>
+<file href="mobile/61V6VWsnrYv.png"/>
+<file href="mobile/5mL9gYAkLpI.png"/>
+<file href="mobile/5u8zA0vf4nG.png"/>
+<file href="mobile/66ixFJaU9Rx.png"/>
+<file href="story_content/report.html"/>
+<file href="mobile/5aXAEM2M52R.png"/>
+<file href="meta.xml"/>
+<file href="story_content/triggers.js"/>
+<file href="story_content/user.js"/>
+<file href="html5/data/css/output.min.css"/>
+<file href="html5/data/js/5l17ljvf6JA.js"/>
+<file href="html5/data/js/5p8P3s6b7rt.js"/>
+<file href="html5/data/js/5pWzCJJvVad.js"/>
+<file href="html5/data/js/5WIkCncFRT4.js"/>
+<file href="html5/data/js/5wJvBrOU88u.js"/>
+<file href="html5/data/js/5Yr6jwBpls4.js"/>
+<file href="html5/data/js/5ZFnT88Fe5f.js"/>
+<file href="html5/data/js/5zL7hKDZb1t.js"/>
+<file href="html5/data/js/60W1urK1eg2.js"/>
+<file href="html5/data/js/60wWmOaPEtj.js"/>
+<file href="html5/data/js/650GNRIDcfh.js"/>
+<file href="html5/data/js/67SPlfTKgum.js"/>
+<file href="html5/data/js/6AprnBH5kam.js"/>
+<file href="html5/data/js/6dLF5ZBUOnJ.js"/>
+<file href="html5/data/js/6G7dG6yLM37.js"/>
+<file href="html5/data/js/6gGuHkvsaAV.js"/>
+<file href="html5/data/js/6GzmBdKDYJ2.js"/>
+<file href="html5/data/js/6H615IzvYEs.js"/>
+<file href="html5/data/js/6hKgRVLYW6h.js"/>
+<file href="html5/data/js/6IECjlLyLvI.js"/>
+<file href="html5/data/js/6jTtLQMgnbn.js"/>
+<file href="html5/data/js/6Kroag7KZ63.js"/>
+<file href="html5/data/js/6NDOu0kIOuL.js"/>
+<file href="html5/data/js/6r8AU1mxVRd.js"/>
+<file href="html5/data/js/6UOlS8riaXp.js"/>
+<file href="html5/data/js/6ZSLQ2HyQzk.js"/>
+<file href="html5/data/js/data.js"/>
+<file href="html5/data/js/frame.js"/>
+<file href="html5/data/js/paths.js"/>
+<file href="html5/lib/scripts/bootstrapper.min.js"/>
+<file href="html5/lib/scripts/frame.desktop.min.js"/>
+<file href="html5/lib/scripts/frame.mobile.min.js"/>
+<file href="html5/lib/scripts/slides.min.js"/>
+<file href="html5/lib/stylesheets/desktop.min.css"/>
+<file href="html5/lib/stylesheets/mobile.min.css"/>
+<file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff"/>
+<file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff"/>
+<file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff"/>
+<file href="analytics-frame.html"/>
+<file href="story.html"/>
+<file href="index_lms.html"/>
+<file href="lms/AICCComm.html"/>
+<file href="lms/blank.html"/>
+<file href="lms/browsersniff.js"/>
+<file href="lms/goodbye.html"/>
+<file href="lms/scormdriver.js"/>
+	    </resource>
+	</resources>
+</manifest>
